@@ -1,0 +1,5 @@
+joblib
+numpy==2.5.5
+pytest
+qiskit==2.6.3
+scikit-learn==1.10.0
