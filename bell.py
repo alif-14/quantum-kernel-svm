@@ -2,9 +2,11 @@ from qiskit import QuantumCircuit
 from qiskit.primitives import StatevectorSampler
 
 qc = QuantumCircuit(2)
+# Try it: the two qubits always give different results (01 or 10)
 # qc.x(1)
 qc.h(0)
 qc.cx(0, 1)
+# Try both: the results still match, unlike the ordinary coins below
 # qc.h(0)
 # qc.h(1)
 qc.measure_all()
